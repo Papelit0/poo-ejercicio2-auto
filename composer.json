@@ -1,0 +1,18 @@
+{
+    "name": "papelito/ejercicio2auto",
+    "description": "ejercicio2auto",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "papelito"
+        }
+    ],
+    "require": {}, 
+    "autoload": {
+        "psr-4": {
+            "Controller\\": "src/Controller",
+            "Model\\": "src/Model",
+            "View\\": "src/View"
+        }
+    }
+}
